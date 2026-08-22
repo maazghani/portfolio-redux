@@ -88,6 +88,13 @@ const projects = [
 
 const articles = [
   {
+    date: "2026.08.22",
+    title: "an MCP server for hiring.cafe",
+    description: "A simple MCP for delivering job results from https://hiring.cafe.",
+    href: "https://blog.maaz.sh/blog/06-hiring-cafe-mcp",
+    type: "2 min read",
+  },
+  {
     date: "2026.08.01",
     title: "Introducing git-to.dev: search github via shortened URLs",
     description:
